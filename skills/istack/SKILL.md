@@ -37,7 +37,8 @@ description: "Rigorous engineering workflow stack adapted from pstack for Hermes
 | `architect` | Settle data shapes, types, and boundaries before writing cross-boundary code. |
 | `arena` | Run N parallel attempts at the same brief, pick a base, graft the best parts. |
 | `swarm` | Fan out N parallel workers across slices or races, return one consolidated report. |
-| `interrogate` | Adversarial multi-perspective diff/design review; only run-proven findings survive. |
+| `interrogate` | Adversarial multi-perspective diff/design review; only run-proven findings survive (read-only). |
+| `self-review` | Lensed PR self-review with subagents + Codex + Claude passes, direct fix & push, and slip-through postmortem. |
 | `blast-radius` | Check what a small diff could break outside itself and prove safety by running code. |
 | `tdd` | Failing-test-first workflow when a cheap local test path exists. |
 | `no-comments` | Strip unnecessary comments via Comment Sicko and fix/encode root constraints. |
