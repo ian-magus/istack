@@ -1,0 +1,26 @@
+{
+  "name": "istack",
+  "version": "0.15.51-istack.1",
+  "description": "Multi-harness engineering rigor skill pack adapted from Lauren Tan's pstack (MIT) for Hermes Agent, OpenAI Codex, Claude Code, Cursor, and general Agent Skills harnesses.",
+  "author": {
+    "name": "Ian (adapted from Lauren Tan's pstack)",
+    "url": "https://github.com/ian-magus/istack"
+  },
+  "homepage": "https://github.com/ian-magus/istack",
+  "repository": "https://github.com/ian-magus/istack",
+  "license": "MIT",
+  "keywords": [
+    "istack",
+    "pstack",
+    "poteto-mode",
+    "hermes",
+    "codex",
+    "claude-code",
+    "agent-skills",
+    "workflow",
+    "principles",
+    "verification"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}
