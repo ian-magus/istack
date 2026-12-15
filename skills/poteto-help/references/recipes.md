@@ -36,6 +36,8 @@ Swap in the real paths, skills, and done checks. Informal wording works.
 
 - `/interrogate the whole branch, but skeptically. don't change anything yet. no nitpicks unless it's a real bug or regression.` Read the Dropped list too.
 - `/self-review PR <number> — pick lenses that fit the diff, run subagents plus Codex and Claude passes, fix and push verified issues, and analyze how they slipped through.`
+- `/security-review check this dev box for any public internet exposure (ports, UFW/iptables, Docker, Tailscale Serve/Funnel, SSH).`
+- `/lockdown-baremetal enable default-deny UFW with Tailscale-only ingress, keep my active SSH session alive until I verify tailnet SSH, and verify Docker stays loopback-only.`
 - `/no-prose <dir or repo>` audits agent-facing markdown, encodes enforceable rules in code and lints, and prunes the rest by blinded ablation.
 - `/create-formal-verification-skill prove <property> holds in <module>, even when <steps> interleave or retry.` After merges or refactors in that code: `/maintain-formal-verification-skill`.
 - `/swarm check every package under <dir> against its check script. one worker per package. one report.`

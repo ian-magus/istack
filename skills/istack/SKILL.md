@@ -39,6 +39,8 @@ description: "Rigorous engineering workflow stack adapted from pstack for Hermes
 | `swarm` | Fan out N parallel workers across slices or races, return one consolidated report. |
 | `interrogate` | Adversarial multi-perspective diff/design review; only run-proven findings survive (read-only). |
 | `self-review` | Lensed PR self-review with subagents + Codex + Claude passes, direct fix & push, and slip-through postmortem. |
+| `security-review` | Read-only security audit of a host, repo, PR, or service (exposure, firewalls, Docker, Tailscale, auth, secrets). |
+| `lockdown-baremetal` | Safely lock down a bare-metal Linux host without lockout (UFW default-deny, Tailscale-only ingress, SSH hardening, Docker loopback audit). |
 | `blast-radius` | Check what a small diff could break outside itself and prove safety by running code. |
 | `tdd` | Failing-test-first workflow when a cheap local test path exists. |
 | `no-comments` | Strip unnecessary comments via Comment Sicko and fix/encode root constraints. |
