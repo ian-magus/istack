@@ -41,6 +41,11 @@ description: "Rigorous engineering workflow stack adapted from pstack for Hermes
 | `self-review` | Lensed PR self-review with subagents + Codex + Claude passes, direct fix & push, and slip-through postmortem. |
 | `security-review` | Read-only security audit of a host, repo, PR, or service (exposure, firewalls, Docker, Tailscale, auth, secrets). |
 | `lockdown-baremetal` | Safely lock down a bare-metal Linux host without lockout (UFW default-deny, Tailscale-only ingress, SSH hardening, Docker loopback audit). |
+| `hardware-identity-setup` | Lockout-proof rollout of hardware-backed SSH (FIDO2 ED25519-SK) and VPN (PIV/X.509) with primary + recovery tokens and revocation checks. |
+| `backup-and-restore-drill` | Audit backup separation/immutability and run an isolated point-in-time restore drill with measured RPO/RTO proof. |
+| `security-telemetry-setup` | Set up and verify off-box log forwarding (SIEM), alert triage with human approval gates, and silent-source telemetry health checks. |
+| `security-architecture-review` | Trust-domain architecture review, assume-breach blast-radius walkthrough, honest control inventory, and rollout roadmap. |
+| `opsec-and-access-lifecycle` | External identity compartmentalization (OPSEC), individual attributable accounts, token onboarding/offboarding revocation, and home/workstation perimeter hygiene. |
 | `blast-radius` | Check what a small diff could break outside itself and prove safety by running code. |
 | `tdd` | Failing-test-first workflow when a cheap local test path exists. |
 | `no-comments` | Strip unnecessary comments via Comment Sicko and fix/encode root constraints. |

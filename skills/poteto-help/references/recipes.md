@@ -38,6 +38,11 @@ Swap in the real paths, skills, and done checks. Informal wording works.
 - `/self-review PR <number> — pick lenses that fit the diff, run subagents plus Codex and Claude passes, fix and push verified issues, and analyze how they slipped through.`
 - `/security-review check this dev box for any public internet exposure (ports, UFW/iptables, Docker, Tailscale Serve/Funnel, SSH).`
 - `/lockdown-baremetal enable default-deny UFW with Tailscale-only ingress, keep my active SSH session alive until I verify tailnet SSH, and verify Docker stays loopback-only.`
+- `/hardware-identity-setup enroll my primary and backup YubiKeys for ED25519-SK SSH, prove both log in, then retire my old software SSH key.`
+- `/backup-and-restore-drill audit our PostgreSQL pgBackRest setup and run an isolated PITR restore drill to measure real RPO and RTO.`
+- `/security-telemetry-setup check which host/auth/firewall/container logs leave this box, verify SIEM delivery, and add silent-source health checks.`
+- `/security-architecture-review map our trust domains, walk assume-breach scenarios, and produce an honest control inventory and rollout roadmap.`
+- `/opsec-and-access-lifecycle audit our admin accounts, public identity separation, offboarding revocation checklist, and remote workstation perimeter.`
 - `/no-prose <dir or repo>` audits agent-facing markdown, encodes enforceable rules in code and lints, and prunes the rest by blinded ablation.
 - `/create-formal-verification-skill prove <property> holds in <module>, even when <steps> interleave or retry.` After merges or refactors in that code: `/maintain-formal-verification-skill`.
 - `/swarm check every package under <dir> against its check script. one worker per package. one report.`

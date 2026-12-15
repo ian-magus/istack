@@ -85,6 +85,11 @@ The default answer is `/poteto-mode`, which runs most of the others when its ste
 | Run a lensed multi-harness PR self-review (subagents + Codex + Claude), fix & push verified issues, and run a slip-through postmortem | [`/self-review`](../self-review/SKILL.md) |
 | Audit a host, repo, PR, or running service for public exposure and security flaws (read-only) | [`/security-review`](../security-review/SKILL.md) |
 | Lock down a bare-metal Linux box safely (default-deny UFW, Tailscale-only ingress, SSH & Docker hardening) without locking yourself out | [`/lockdown-baremetal`](../lockdown-baremetal/SKILL.md) |
+| Migrate SSH and VPN access to hardware-backed tokens (YubiKey FIDO2 ED25519-SK, PIV/X.509) with primary + offline recovery tokens and revocation tests | [`/hardware-identity-setup`](../hardware-identity-setup/SKILL.md) |
+| Audit backup isolation/immutability and prove database/secret recovery with an isolated PITR restore drill | [`/backup-and-restore-drill`](../backup-and-restore-drill/SKILL.md) |
+| Set up or audit off-box security log forwarding (SIEM), alert triage workflows, and silent-source telemetry health checks | [`/security-telemetry-setup`](../security-telemetry-setup/SKILL.md) |
+| Review trust domains, run assume-breach blast-radius scenarios, and build a dependency-ordered security rollout plan | [`/security-architecture-review`](../security-architecture-review/SKILL.md) |
+| Audit external OPSEC, individual admin accounts, token onboarding/offboarding revocation checklists, and remote/home perimeter hygiene | [`/opsec-and-access-lifecycle`](../opsec-and-access-lifecycle/SKILL.md) |
 | Fix a bug test-first when a cheap local test exists | [`/tdd`](../tdd/SKILL.md) |
 | Apply TypeScript rules to `.ts` or `.tsx` work | [`/typescript-best-practices`](../typescript-best-practices/SKILL.md) |
 | Strip comments before review, using a reviewer that didn't write them | [`/no-comments`](../no-comments/SKILL.md) |
@@ -114,7 +119,7 @@ Close calls:
 - `/how` explains what the code does. `/why` explains the reasons. `/teach` runs one or both and explains the result plainly.
 - `/arena` gives every worker the same brief and merges the best parts. `/swarm` splits work into slices or a race and returns one report.
 - `/interrogate` is a read-only adversarial diff review where only run-proven findings survive. `/self-review` allocates targeted lenses across subagents plus Codex and Claude passes, fixes and pushes verified issues directly on the PR, and finishes with a slip-through process postmortem. `/blast-radius` looks for breakage outside the diff and proves the one fact that makes the change safe.
-- `/security-review` is a read-only audit of host/network exposure or code/service security. `/lockdown-baremetal` actively hardens a bare-metal Linux host (UFW default-deny, Tailscale-only ingress, SSH hardening, Docker isolation) with lockout safeguards.
+- `/security-review` is a read-only audit of host/network exposure or code/service security. `/lockdown-baremetal` actively hardens a bare-metal Linux host (UFW default-deny, Tailscale-only ingress, SSH hardening, Docker isolation) with lockout safeguards. `/security-architecture-review` zooms out to multi-domain architecture and assume-breach blast radius. `/hardware-identity-setup`, `/backup-and-restore-drill`, `/security-telemetry-setup`, and `/opsec-and-access-lifecycle` execute deep dives on identity tokens, tested recovery, SIEM/alerting health, and human access governance.
 - `/recall` rebuilds context across recent chats. `/ketchup` covers only this chat since the user's last message. Resuming one specific chat or branch is the Session pickup playbook.
 - `/figure-it-out` designs one rigorous run. The Autonomous run playbook drives one task to a finish condition.
 - `/correct` starts from recurring agent mistakes and encodes fixes. `/no-prose` audits existing docs, rules, and skills top-down and deletes prose that fails blinded ablation.
