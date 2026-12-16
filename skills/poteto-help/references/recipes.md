@@ -25,6 +25,13 @@ Swap in the real paths, skills, and done checks. Informal wording works.
 
 ## Design and plan
 
+- `/design-round explore three genuinely different counterparties screens with the same fictional ready, approval-needed, and blocked firms. do not implement yet.`
+- `/design-tradeoff compare visible metric columns against one private-metrics disclosure. distinguish Private, zero, and Unavailable.`
+- `/design-copy give three complete signing sections. one person and one service signed; one signature remains. signed does not mean settled.`
+- `/design-motion storyboard three Awaiting signature to Signed transitions with interruption and reduced-motion behavior.`
+- `/design-from-sketch inspect this redacted sketch, preserve navigation and primary action, and compare two middle-region options.`
+- `/design-mockups show the concepts at the same scale in one standalone offline HTML/CSS file. no scripts, remote assets, server, or installs.`
+
 - `/poteto-mode prototype a few options for <feature>. take screenshots or videos for me to compare.`
 - `/poteto-mode we need <feature>. /architect it first, and answer open questions with prototypes. let me review before proceeding.`
 - `/poteto-mode write a tutorial for how i would use <new package> first. then /teach me why it beats the current one.`

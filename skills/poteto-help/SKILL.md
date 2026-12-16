@@ -79,6 +79,12 @@ The default answer is `/poteto-mode`, which runs most of the others when its ste
 | Catch up like `/ketchup`, in a short subtitled video of slides, with the waiting calls as text under it | [`/ketchup-video`](../ketchup-video/SKILL.md) |
 | Know what a small diff could break outside itself | [`/blast-radius`](../blast-radius/SKILL.md) |
 | Settle types and module shape before code that crosses a function boundary | [`/architect`](../architect/SKILL.md) |
+| Review three UI concepts in chat before implementation | [`/design-round`](../design-round/SKILL.md) |
+| Settle one UI trade-off with two concrete options | [`/design-tradeoff`](../design-tradeoff/SKILL.md) |
+| Compare complete UI-copy versions, preserving status meanings | [`/design-copy`](../design-copy/SKILL.md) |
+| Compare timed motion storyboards, interruptions, and reduced-motion states | [`/design-motion`](../design-motion/SKILL.md) |
+| Interpret a sketch while preserving locked relationships | [`/design-from-sketch`](../design-from-sketch/SKILL.md) |
+| Produce offline side-by-side HTML/CSS mockups without scripts or servers | [`/design-mockups`](../design-mockups/SKILL.md) |
 | Get several attempts at one brief, merged into the best one | [`/arena`](../arena/SKILL.md) |
 | Run parallel checks over slices, or race workers, as cloud agents | [`/swarm`](../swarm/SKILL.md) |
 | Have different models review a diff and try to break it (read-only) | [`/interrogate`](../interrogate/SKILL.md) |
@@ -143,7 +149,7 @@ Playbooks are step lists inside `/poteto-mode`, not skills, so they have no slas
 
 Without `/poteto-mode`, a phrase such as "babysit this pr" can start Cursor's own skill for the same job instead. The Playbooks section of [`poteto-mode`](../poteto-mode/SKILL.md) lists every playbook. [Guide page 6](../../docs/guide/06-verify-and-ship.md) covers opening, babysitting, and landing a PR.
 
-pstack has no planning skill. Cursor's Plan Mode works alongside it. For work that spans phases or stacked PRs, asking `/poteto-mode` for a plan runs the [Multi-phase plan playbook](../poteto-mode/playbooks/multi-phase-plan.md), which writes the plan and doesn't implement it. For a design question, the Prototype playbook or `/architect` settles it in code first.
+pstack has no planning skill. Cursor's Plan Mode works alongside it. For work that spans phases or stacked PRs, asking `/poteto-mode` for a plan runs the [Multi-phase plan playbook](../poteto-mode/playbooks/multi-phase-plan.md), which writes the plan and doesn't implement it. For code boundaries, the Prototype playbook or `/architect` can settle a question in code. For a review of UI concepts, copy, motion, or a sketch before implementation, use `/design-round` and its focused skills instead; those stay in chat with synthetic data and no server/install/live-system steps. Accepting a concept is not permission to build.
 
 Principles are one-rule skills that `/poteto-mode` reads and cites in its replies. The user rarely invokes one. They steer with the names instead, as in "apply prove it works. show me the real output." Typing `/principle-<name>` still loads one on demand. [Guide page 8](../../docs/guide/08-principles.md) lists them.
 

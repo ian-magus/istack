@@ -35,6 +35,12 @@ description: "Rigorous engineering workflow stack adapted from pstack for Hermes
 | `sharpen` | Rewrite a prompt deeper (not bigger) before running it. |
 | `reframe` | Find expert terminology and neighbor-field analogies for an unnamed problem. |
 | `architect` | Settle data shapes, types, and boundaries before writing cross-boundary code. |
+| `design-round` | Chat-first UI review: three distinct screen concepts, shared fictional data, and plain-language feedback before implementation. |
+| `design-tradeoff` | Compare two options for one UI decision with other choices held fixed. |
+| `design-copy` | Compare two or three complete UI-copy versions with precise status semantics. |
+| `design-motion` | Timed state-transition storyboards with interruption and reduced-motion behavior. |
+| `design-from-sketch` | Preserve observed/locked sketch relationships and compare two alternatives for the unlocked region. |
+| `design-mockups` | Same-scale side-by-side mockups in one offline HTML/CSS file; no scripts, remote assets, server, or installs. |
 | `arena` | Run N parallel attempts at the same brief, pick a base, graft the best parts. |
 | `swarm` | Fan out N parallel workers across slices or races, return one consolidated report. |
 | `interrogate` | Adversarial multi-perspective diff/design review; only run-proven findings survive (read-only). |
