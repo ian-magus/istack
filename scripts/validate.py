@@ -95,9 +95,10 @@ def main() -> int:
                     "(run python3 scripts/sync-codex-policy.py)"
                 )
 
-    # 3. Validate relative links across README.md, docs/harness/, and skills/
+    # 3. Validate relative links across README.md, top-level docs, docs/harness/, and skills/
     md_files = [
         ROOT / "README.md",
+        *sorted((ROOT / "docs").glob("*.md")),
         *sorted((ROOT / "docs" / "harness").glob("*.md")),
         *sorted(SKILLS.rglob("*.md")),
     ]
