@@ -56,6 +56,7 @@ description: "Rigorous engineering workflow stack adapted from pstack for Hermes
 | `tdd` | Failing-test-first workflow when a cheap local test path exists. |
 | `no-comments` | Strip unnecessary comments via Comment Sicko and fix/encode root constraints. |
 | `unslop` | Remove AI writing tells from prose. |
+| `ui-unslop` | Strip AI-generated UI clutter using 10 strict rules (no left borders, plain copy, single modals, exception-only badges, clickable rows, one skeleton). |
 | `bro` | Restate the last message in plain human language. |
 | `technical-writing` | Layered doc standard for READMEs, RFCs, PR descriptions, and commit messages. |
 | `typescript-best-practices` | Ground `type-system-discipline` in concrete TypeScript patterns. |

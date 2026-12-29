@@ -31,6 +31,7 @@ Swap in the real paths, skills, and done checks. Informal wording works.
 - `/design-motion storyboard three Awaiting signature to Signed transitions with interruption and reduced-motion behavior.`
 - `/design-from-sketch inspect this redacted sketch, preserve navigation and primary action, and compare two middle-region options.`
 - `/design-mockups show the concepts at the same scale in one standalone offline HTML/CSS file. no scripts, remote assets, server, or installs.`
+- `/ui-unslop audit <dir or page> against the 10 rules, list every violation, strip left borders/extra copy/routine badges/nested modals, make full rows clickable, and verify in a real browser.`
 
 - `/poteto-mode prototype a few options for <feature>. take screenshots or videos for me to compare.`
 - `/poteto-mode we need <feature>. /architect it first, and answer open questions with prototypes. let me review before proceeding.`

@@ -21,7 +21,7 @@ The remaining triggers live only here:
 - A fork you could settle by running something → prototype it per `playbooks/prototype.md` instead of asking.
 - Code → name the data shape first. Across a function boundary → **architect**. Fan-out → **swarm**. Bakeoff → **arena**. Contested design → **interrogate**. Lensed PR self-review, fix & postmortem → **self-review**. Security & infra defense-in-depth → **security-review**, **lockdown-baremetal**, **hardware-identity-setup**, **backup-and-restore-drill**, **security-telemetry-setup**, **security-architecture-review**, **opsec-and-access-lifecycle**.
 - UI concept/copy/motion/sketch review before implementation → **design-round** (routes to **design-tradeoff**, **design-copy**, **design-motion**, **design-from-sketch**, **design-mockups**). Its chat-first, synthetic-data, no-server/no-install defaults and feedback gate override the Prototype playbook's running-preview defaults for this request; accepting a direction is not implementation authorization.
-- Prose, your reply included → **unslop**. Docs, PR descriptions, commit messages → **technical-writing**.
+- Prose, your reply included → **unslop**. UI cleanup & visual restraint pass → **ui-unslop**. Docs, PR descriptions, commit messages → **technical-writing**.
 - Before commit → `/deslop` (from `cursor-team-kit` if installed; otherwise see **Harness**). Before review → **no-comments**.
 - Shipping UI / IDE / CLI → `control-ui` or `control-cli` (from `cursor-team-kit` if installed; otherwise see **Harness**).
 - A number you measured → **benchmark-checklist**.

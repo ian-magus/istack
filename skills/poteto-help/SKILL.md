@@ -100,6 +100,7 @@ The default answer is `/poteto-mode`, which runs most of the others when its ste
 | Apply TypeScript rules to `.ts` or `.tsx` work | [`/typescript-best-practices`](../typescript-best-practices/SKILL.md) |
 | Strip comments before review, using a reviewer that didn't write them | [`/no-comments`](../no-comments/SKILL.md) |
 | Clean AI tells out of prose | [`/unslop`](../unslop/SKILL.md) |
+| Audit and strip AI-generated UI clutter (left borders, extra text, nested modals, noisy badges, layout shift) | [`/ui-unslop`](../ui-unslop/SKILL.md) |
 | Write docs, an RFC, a README, a PR description, or a commit message to a standard | [`/technical-writing`](../technical-writing/SKILL.md) |
 | Hear the last reply again in plain words | [`/bro`](../bro/SKILL.md) |
 | Give agents a scripted way to drive the app and prove behavior | [`/create-verification-skill`](../create-verification-skill/SKILL.md) |
@@ -128,6 +129,7 @@ Close calls:
 - `/security-review` is a read-only audit of host/network exposure or code/service security. `/lockdown-baremetal` actively hardens a bare-metal Linux host (UFW default-deny, Tailscale-only ingress, SSH hardening, Docker isolation) with lockout safeguards. `/security-architecture-review` zooms out to multi-domain architecture and assume-breach blast radius. `/hardware-identity-setup`, `/backup-and-restore-drill`, `/security-telemetry-setup`, and `/opsec-and-access-lifecycle` execute deep dives on identity tokens, tested recovery, SIEM/alerting health, and human access governance.
 - `/recall` rebuilds context across recent chats. `/ketchup` covers only this chat since the user's last message. Resuming one specific chat or branch is the Session pickup playbook.
 - `/figure-it-out` designs one rigorous run. The Autonomous run playbook drives one task to a finish condition.
+- `/unslop` cleans AI tells out of prose. `/ui-unslop` audits and cleans AI-generated UI clutter across components and CSS (and supports a multi-worker swarm fan-out on full apps).
 - `/correct` starts from recurring agent mistakes and encodes fixes. `/no-prose` audits existing docs, rules, and skills top-down and deletes prose that fails blinded ablation.
 
 Not in pstack:
